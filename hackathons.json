@@ -1,5 +1,44 @@
 [
   {
+    "id": "tata-crucible-campus-quiz-2026",
+    "title": "Tata Crucible Campus Quiz 2026",
+    "name": "Tata Crucible Campus Quiz 2026",
+    "organizer": "Tata Group",
+    "location": "Online",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  ₹ 2,50,000 + PPO",
+    "teamSize": "Individual",
+    "deadline": "Open",
+    "link": "https://unstop.com/quiz/crp-tata-crucible-campus-quiz-2026-tata-crucible-quiz-2026-2027-tata-group-1772214",
+    "registerUrl": "https://unstop.com/quiz/crp-tata-crucible-campus-quiz-2026-tata-crucible-quiz-2026-2027-tata-group-1772214"
+  },
+  {
+    "id": "contextcon",
+    "title": "ContextCon",
+    "name": "ContextCon",
+    "organizer": "YugabyteDB",
+    "location": "Online",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  USD 10,000",
+    "teamSize": "1 - 4",
+    "deadline": "Open",
+    "link": "https://www.hackerearth.com/community/challenges/hackathon/contextcon-remember-everything/",
+    "registerUrl": "https://www.hackerearth.com/community/challenges/hackathon/contextcon-remember-everything/"
+  },
+  {
+    "id": "rcai-2027-24-hour-student-hackathon",
+    "title": "RCAI 2027 – 24-Hour Student Hackathon",
+    "name": "RCAI 2027 – 24-Hour Student Hackathon",
+    "organizer": "NIT Calicut",
+    "location": "Chennai",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  TBA",
+    "teamSize": "2 - 4",
+    "deadline": "Open",
+    "link": "https://rcai2027.nitc.ac.in/creg.php",
+    "registerUrl": "https://rcai2027.nitc.ac.in/creg.php"
+  },
+  {
     "id": "robosoccer-roborun-2027",
     "title": "Robosoccer & RoboRun 2027",
     "name": "Robosoccer & RoboRun 2027",
@@ -505,44 +544,5 @@
     "deadline": "Open",
     "link": "https://unstop.com/competitions/robowars-2027-iit-madras-1781011",
     "registerUrl": "https://unstop.com/competitions/robowars-2027-iit-madras-1781011"
-  },
-  {
-    "id": "innodata-ai-hackathon",
-    "title": "Innodata AI Hackathon",
-    "name": "Innodata AI Hackathon",
-    "organizer": "Innodata",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  ₹10 Lakhs",
-    "teamSize": "3 - 4",
-    "deadline": "Open",
-    "link": "https://hack2skill.com/event/innodata/?utm_source=hack2skill&utm_medium=homepage&sectionid=6aeb0aaf6808a5c6d6557fbe",
-    "registerUrl": "https://hack2skill.com/event/innodata/?utm_source=hack2skill&utm_medium=homepage&sectionid=6aeb0aaf6808a5c6d6557fbe"
-  },
-  {
-    "id": "fintech-innovation-hackathon-2026",
-    "title": "FinTech Innovation Hackathon 2026",
-    "name": "FinTech Innovation Hackathon 2026",
-    "organizer": "St Aloysius × Reserve Bank Innovation Hub",
-    "location": "Online",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  ₹3,00,000.",
-    "teamSize": "1 - 2",
-    "deadline": "Open",
-    "link": "https://fintech-hackathon.aimit.edu.in/",
-    "registerUrl": "https://fintech-hackathon.aimit.edu.in/"
-  },
-  {
-    "id": "ai-in-agri-buildathon",
-    "title": "AI in Agri Buildathon",
-    "name": "AI in Agri Buildathon",
-    "organizer": "Bharat1.ai",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  ₹5,00,000",
-    "teamSize": "1 - 4",
-    "deadline": "Open",
-    "link": "https://www.bharat1.ai/Buildathons?track=agritech",
-    "registerUrl": "https://www.bharat1.ai/Buildathons?track=agritech"
   }
 ]
