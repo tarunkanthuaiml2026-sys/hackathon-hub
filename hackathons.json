@@ -1,5 +1,70 @@
 [
   {
+    "id": "shaastra-2027-annual-technical-festival-of-iit-madras",
+    "title": "Shaastra 2027 – Annual Technical Festival of IIT Madras",
+    "name": "Shaastra 2027 – Annual Technical Festival of IIT Madras",
+    "organizer": "IIT, Madras",
+    "location": "Chennai",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  ₹10,00,000",
+    "teamSize": "individual",
+    "deadline": "Open",
+    "link": "https://shaastra.org/",
+    "registerUrl": "https://shaastra.org/"
+  },
+  {
+    "id": "neurohack",
+    "title": "NeuroHack",
+    "name": "NeuroHack",
+    "organizer": "Indian Institute of Technology (IIT), Bhubaneswar",
+    "location": "Chennai",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  ₹ 80,000",
+    "teamSize": "1 - 4",
+    "deadline": "Open",
+    "link": "https://unstop.com/hackathons/neurohack-2027-iit-madras-1781449",
+    "registerUrl": "https://unstop.com/hackathons/neurohack-2027-iit-madras-1781449"
+  },
+  {
+    "id": "code-relay-5-0",
+    "title": "Code Relay 5.0",
+    "name": "Code Relay 5.0",
+    "organizer": "Indian Institute of Technology (IIT), Bhubaneswar",
+    "location": "Online",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  ₹ 3,10,000",
+    "teamSize": "2 - 4",
+    "deadline": "Open",
+    "link": "https://unstop.com/hackathons/code-relay-50-indian-institute-of-technology-iit-bhubaneswar-1810370",
+    "registerUrl": "https://unstop.com/hackathons/code-relay-50-indian-institute-of-technology-iit-bhubaneswar-1810370"
+  },
+  {
+    "id": "junction-2027",
+    "title": "Junction 2027",
+    "name": "Junction 2027",
+    "organizer": "Association for Industrial Development (AID), Nagpur",
+    "location": "Online",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  ₹1,75,000",
+    "teamSize": "2 - 4",
+    "deadline": "Open",
+    "link": "https://junction2027.aidnagpur.in/#vidarbha",
+    "registerUrl": "https://junction2027.aidnagpur.in/#vidarbha"
+  },
+  {
+    "id": "startup-series-a-startup-pitching-competition",
+    "title": "Startup Series - A Startup Pitching Competition",
+    "name": "Startup Series - A Startup Pitching Competition",
+    "organizer": "Indian Institute of Technology (IIT), Madras",
+    "location": "Chennai",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  ₹7,00,000",
+    "teamSize": "1–4 people",
+    "deadline": "Open",
+    "link": "https://unstop.com/competitions/startup-series-a-startup-pitching-competition-iit-madras-1828423?selectedItem=i_4806",
+    "registerUrl": "https://unstop.com/competitions/startup-series-a-startup-pitching-competition-iit-madras-1828423?selectedItem=i_4806"
+  },
+  {
     "id": "tata-crucible-campus-quiz-2026",
     "title": "Tata Crucible Campus Quiz 2026",
     "name": "Tata Crucible Campus Quiz 2026",
@@ -492,57 +557,5 @@
     "deadline": "Open",
     "link": "https://rackitup.karmaenterprises.tech/#themes",
     "registerUrl": "https://rackitup.karmaenterprises.tech/#themes"
-  },
-  {
-    "id": "bharat-pitchathon-5-0",
-    "title": "Bharat Pitchathon 5.0",
-    "name": "Bharat Pitchathon 5.0",
-    "organizer": "Headstart Network Foundation",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  TBA",
-    "teamSize": "1–4 people",
-    "deadline": "Open",
-    "link": "https://www.headstart.in/bharat-pitchathon",
-    "registerUrl": "https://www.headstart.in/bharat-pitchathon"
-  },
-  {
-    "id": "ai-vibeathon-2026",
-    "title": "AI VIBEATHON 2026",
-    "name": "AI VIBEATHON 2026",
-    "organizer": "Echo Engineers in collaboration with PromptWars. The ev",
-    "location": "Online",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  ₹50,000",
-    "teamSize": "1 - 4",
-    "deadline": "Open",
-    "link": "https://hack2skill.com/event/promptwars-x-aivibeathon2026?utm_source=hack2skill&utm_medium=homepage&sectionid=6aed9df86808a5c6d6f86407",
-    "registerUrl": "https://hack2skill.com/event/promptwars-x-aivibeathon2026?utm_source=hack2skill&utm_medium=homepage&sectionid=6aed9df86808a5c6d6f86407"
-  },
-  {
-    "id": "agentic-ai-in-bfsi",
-    "title": "Agentic AI in BFSI",
-    "name": "Agentic AI in BFSI",
-    "organizer": "IIT Bombay",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  ₹ 1,00,000",
-    "teamSize": "1 - 4",
-    "deadline": "Open",
-    "link": "https://unstop.com/hackathons/agentic-ai-in-bfsi-hackathon-iit-bombay-1800857",
-    "registerUrl": "https://unstop.com/hackathons/agentic-ai-in-bfsi-hackathon-iit-bombay-1800857"
-  },
-  {
-    "id": "robowars-2027",
-    "title": "Robowars 2027",
-    "name": "Robowars 2027",
-    "organizer": "IIT Madras",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  ₹3 Lakhs",
-    "teamSize": "1 - 5",
-    "deadline": "Open",
-    "link": "https://unstop.com/competitions/robowars-2027-iit-madras-1781011",
-    "registerUrl": "https://unstop.com/competitions/robowars-2027-iit-madras-1781011"
   }
 ]
