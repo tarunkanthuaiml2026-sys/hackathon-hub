@@ -1,5 +1,70 @@
 [
   {
+    "id": "protocol-zero-boot-ctf",
+    "title": "Protocol Zero: Boot - CTF",
+    "name": "Protocol Zero: Boot - CTF",
+    "organizer": "IIT Madras",
+    "location": "Online",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  ₹ 10,00,000 + internship opportuniti",
+    "teamSize": "2 - 3",
+    "deadline": "Open",
+    "link": "https://unstop.com/hackathons/protocol-zero-boot-hack-ctf-centre-for-cybersecurity-trust-and-reliability-iit-madras-cystar-1798676",
+    "registerUrl": "https://unstop.com/hackathons/protocol-zero-boot-hack-ctf-centre-for-cybersecurity-trust-and-reliability-iit-madras-cystar-1798676"
+  },
+  {
+    "id": "nhai-hackathon-8-0",
+    "title": "NHAI Hackathon 8.0",
+    "name": "NHAI Hackathon 8.0",
+    "organizer": "National Highways Authority of India",
+    "location": "Chennai",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  ₹3,50,000",
+    "teamSize": "1–4 people",
+    "deadline": "Open",
+    "link": "https://hackathon.nhai.org/Hackathon/",
+    "registerUrl": "https://hackathon.nhai.org/Hackathon/"
+  },
+  {
+    "id": "kanniyakumari-hackathon-2027",
+    "title": "Kanniyakumari Hackathon 2027",
+    "name": "Kanniyakumari Hackathon 2027",
+    "organizer": "StartupTN (Tamil Nadu Startup and Innovation Mission)",
+    "location": "Chennai",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  TBA",
+    "teamSize": "1–4 people",
+    "deadline": "Open",
+    "link": "https://drive.google.com/file/d/1t3F_K6yGm1pZQ-HNT1GmYnWUGhdEZrMI/view?usp=sharing",
+    "registerUrl": "https://drive.google.com/file/d/1t3F_K6yGm1pZQ-HNT1GmYnWUGhdEZrMI/view?usp=sharing"
+  },
+  {
+    "id": "emotion-in-motion",
+    "title": "Emotion in Motion",
+    "name": "Emotion in Motion",
+    "organizer": "Renesas and Arduino",
+    "location": "Online",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  $14,000+",
+    "teamSize": "1–4 people",
+    "deadline": "Open",
+    "link": "https://www.hackster.io/contests/emotion-in-motion#challengeNav",
+    "registerUrl": "https://www.hackster.io/contests/emotion-in-motion#challengeNav"
+  },
+  {
+    "id": "2027-student-design-competition",
+    "title": "2027 Student Design Competition",
+    "name": "2027 Student Design Competition",
+    "organizer": "IEEE",
+    "location": "Chennai",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  $3,000 USD",
+    "teamSize": "3 - 6",
+    "deadline": "Open",
+    "link": "https://ieee-cas.org/post/news/2027-student-design-competition",
+    "registerUrl": "https://ieee-cas.org/post/news/2027-student-design-competition"
+  },
+  {
     "id": "cyberpeace-foundation-isr-innovation-hackathon",
     "title": "CyberPeace Foundation ISR Innovation Hackathon",
     "name": "CyberPeace Foundation ISR Innovation Hackathon",
@@ -479,57 +544,5 @@
     "deadline": "Open",
     "link": "https://hack2skill.com/event/build2036/?utm_source=hack2skill&utm_medium=homepage&sectionid=6afbd909960d6235449ee200",
     "registerUrl": "https://hack2skill.com/event/build2036/?utm_source=hack2skill&utm_medium=homepage&sectionid=6afbd909960d6235449ee200"
-  },
-  {
-    "id": "hebbian-x-gemini-robotics-and-physical-ai-hackathon-2026",
-    "title": "Hebbian x gemini robotics and physical AI hackathon 2026",
-    "name": "Hebbian x gemini robotics and physical AI hackathon 2026",
-    "organizer": "Hebbian x Gemini",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  $4,000 + PPO",
-    "teamSize": "4",
-    "deadline": "Open",
-    "link": "https://hebbianrobotics.com/hackathon/",
-    "registerUrl": "https://hebbianrobotics.com/hackathon/"
-  },
-  {
-    "id": "surakshit-bharat-innovation-challenge",
-    "title": "Surakshit Bharat Innovation Challenge",
-    "name": "Surakshit Bharat Innovation Challenge",
-    "organizer": "Ministry of Home Affairs",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  ₹2,25,000",
-    "teamSize": "5 - 6",
-    "deadline": "Open",
-    "link": "https://docs.google.com/forms/d/e/1FAIpQLSctBLG3kJjCb9zwUAzqk76loLCAK92CtVi0IoX9-MGjY9XQdQ/viewform",
-    "registerUrl": "https://docs.google.com/forms/d/e/1FAIpQLSctBLG3kJjCb9zwUAzqk76loLCAK92CtVi0IoX9-MGjY9XQdQ/viewform"
-  },
-  {
-    "id": "rajasthan-police-hackathon-2026",
-    "title": "Rajasthan Police Hackathon 2026",
-    "name": "Rajasthan Police Hackathon 2026",
-    "organizer": "Rajasthan Police",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  ₹ 5,00,000",
-    "teamSize": "1 - 4",
-    "deadline": "Open",
-    "link": "https://rajasthanpolicehackathon.in/",
-    "registerUrl": "https://rajasthanpolicehackathon.in/"
-  },
-  {
-    "id": "idex-innovations-for-defence-excellence-",
-    "title": "iDEX (Innovations for Defence Excellence)",
-    "name": "iDEX (Innovations for Defence Excellence)",
-    "organizer": "Defence Innovation Organisation (DIO)",
-    "location": "Online",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount: Funding Up to ₹1.5 crore under DISC",
-    "teamSize": "Individual",
-    "deadline": "Open",
-    "link": "https://idex.gov.in//disc-category/VlAzd0QxdGVhQ05jZlpNenF6eit6UT09OjpEaXh0WjZRQVlCbFFrZDRBc25UVE93PT0=",
-    "registerUrl": "https://idex.gov.in//disc-category/VlAzd0QxdGVhQ05jZlpNenF6eit6UT09OjpEaXh0WjZRQVlCbFFrZDRBc25UVE93PT0="
   }
 ]
