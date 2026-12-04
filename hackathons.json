@@ -1,5 +1,44 @@
 [
   {
+    "id": "adaptive-intelligence-challenge",
+    "title": "Adaptive Intelligence Challenge",
+    "name": "Adaptive Intelligence Challenge",
+    "organizer": "Adaption",
+    "location": "Online",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  ₹3 Lakhs",
+    "teamSize": "Individual",
+    "deadline": "Open",
+    "link": "https://hackculture.io/hackathons/adaptive-intelligence-challenge",
+    "registerUrl": "https://hackculture.io/hackathons/adaptive-intelligence-challenge"
+  },
+  {
+    "id": "the-pcbway-9th-project-design-contest",
+    "title": "The PCBWay 9th Project Design Contest",
+    "name": "The PCBWay 9th Project Design Contest",
+    "organizer": "PCBWay.",
+    "location": "Chennai",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  $6,000 USD",
+    "teamSize": "1 - 4",
+    "deadline": "Open",
+    "link": "https://www.pcbway.com/activity/9th-project-design-contest.html",
+    "registerUrl": "https://www.pcbway.com/activity/9th-project-design-contest.html"
+  },
+  {
+    "id": "in-space-student-competition-2027",
+    "title": "IN-SPACe Student Competition 2027",
+    "name": "IN-SPACe Student Competition 2027",
+    "organizer": "DOS, Government of India",
+    "location": "l Rocketry Stream",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  TBA",
+    "teamSize": "6 + 1 Faculty",
+    "deadline": "Open",
+    "link": "https://www.inspace.gov.in/inspace?id=model_rocketry_cansat_competition_2027",
+    "registerUrl": "https://www.inspace.gov.in/inspace?id=model_rocketry_cansat_competition_2027"
+  },
+  {
     "id": "protocol-zero-boot-ctf",
     "title": "Protocol Zero: Boot - CTF",
     "name": "Protocol Zero: Boot - CTF",
@@ -479,70 +518,5 @@
     "deadline": "Open",
     "link": "https://unstop.com/competitions/tech-and-innovation-fair-2027-iit-madras-1750219?selectedItem=i_4707",
     "registerUrl": "https://unstop.com/competitions/tech-and-innovation-fair-2027-iit-madras-1750219?selectedItem=i_4707"
-  },
-  {
-    "id": "shaastra-2027-workshops",
-    "title": "Shaastra 2027 Workshops",
-    "name": "Shaastra 2027 Workshops",
-    "organizer": "Indian Institute of Technology (IIT), Madras",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "See Details",
-    "teamSize": "Individual",
-    "deadline": "Open",
-    "link": "https://unstop.com/c/indian-institute-of-technology-iit-madras-placement-interview-competitions-articles-videos-606",
-    "registerUrl": "https://unstop.com/c/indian-institute-of-technology-iit-madras-placement-interview-competitions-articles-videos-606"
-  },
-  {
-    "id": "simhastha-2028-grand-innovation-challenge",
-    "title": "Simhastha 2028 – Grand Innovation Challenge",
-    "name": "Simhastha 2028 – Grand Innovation Challenge",
-    "organizer": "Government of Madhya Pradesh",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  TBA",
-    "teamSize": "1 - 2",
-    "deadline": "Open",
-    "link": "https://ugconclave.mp.gov.in/hackathon/hackathon-inauguration.html",
-    "registerUrl": "https://ugconclave.mp.gov.in/hackathon/hackathon-inauguration.html"
-  },
-  {
-    "id": "transport-stack-hackathon-2026",
-    "title": "Transport Stack Hackathon 2026",
-    "name": "Transport Stack Hackathon 2026",
-    "organizer": "Delhi Transport Stack",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  ₹2,75,000",
-    "teamSize": "2 - 3",
-    "deadline": "Open",
-    "link": "https://whereuelevate.com/drills/transport-stack-hackathon-2026",
-    "registerUrl": "https://whereuelevate.com/drills/transport-stack-hackathon-2026"
-  },
-  {
-    "id": "roscon-india-2026",
-    "title": "ROSCon India 2026",
-    "name": "ROSCon India 2026",
-    "organizer": "Rigbetel Labs, Open Robotics",
-    "location": "Chennai",
-    "eligibility": "I, II, III, IV",
-    "prize": "See Details",
-    "teamSize": "1–4 people",
-    "deadline": "Open",
-    "link": "https://rosconindia.in/",
-    "registerUrl": "https://rosconindia.in/"
-  },
-  {
-    "id": "build-2036-hackathon-2026",
-    "title": "BUILD 2036 – Hackathon 2026",
-    "name": "BUILD 2036 – Hackathon 2026",
-    "organizer": "TiE Global Summit 2026",
-    "location": "Chennai",
-    "eligibility": "I, II, III,  IV",
-    "prize": "Amount:  ₹6,00,000",
-    "teamSize": "Individual",
-    "deadline": "Open",
-    "link": "https://hack2skill.com/event/build2036/?utm_source=hack2skill&utm_medium=homepage&sectionid=6afbd909960d6235449ee200",
-    "registerUrl": "https://hack2skill.com/event/build2036/?utm_source=hack2skill&utm_medium=homepage&sectionid=6afbd909960d6235449ee200"
   }
 ]
