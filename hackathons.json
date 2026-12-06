@@ -1,5 +1,31 @@
 [
   {
+    "id": "aicd-global-hackathon-2027",
+    "title": "AICD Global Hackathon 2027",
+    "name": "AICD Global Hackathon 2027",
+    "organizer": "AI Community Days (AICD)",
+    "location": "Online",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  TBA",
+    "teamSize": "2 - 5",
+    "deadline": "Open",
+    "link": "https://www.aicommunitydays.ai/hackathon",
+    "registerUrl": "https://www.aicommunitydays.ai/hackathon"
+  },
+  {
+    "id": "fitt-microsoft-ai-hackathon-unnati-ai-2-0",
+    "title": "FITT × Microsoft AI Hackathon – UNNATI AI 2.0",
+    "name": "FITT × Microsoft AI Hackathon – UNNATI AI 2.0",
+    "organizer": "IIT Delhi, Microsoft",
+    "location": "Online",
+    "eligibility": "I, II, III, IV",
+    "prize": "Amount:  TBA",
+    "teamSize": "2 - 4",
+    "deadline": "Open",
+    "link": "https://accubate.fitt-iitd.in/en/ext/form/23849/1/apply",
+    "registerUrl": "https://accubate.fitt-iitd.in/en/ext/form/23849/1/apply"
+  },
+  {
     "id": "ai-hackathon-greece-2027",
     "title": "AI Hackathon Greece 2027",
     "name": "AI Hackathon Greece 2027",
@@ -479,31 +505,5 @@
     "deadline": "Open",
     "link": "https://techfest.org/competitions/Aeromodelling-2026",
     "registerUrl": "https://techfest.org/competitions/Aeromodelling-2026"
-  },
-  {
-    "id": "november-product-trial-game-on-imagine-the-impossible",
-    "title": "November Product Trial - Game On: Imagine The Impossible",
-    "name": "November Product Trial - Game On: Imagine The Impossible",
-    "organizer": "Google Student Ambassadors (India)",
-    "location": "Online",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  TBA",
-    "teamSize": "1–4 people",
-    "deadline": "Open",
-    "link": "https://docs.google.com/forms/d/e/1FAIpQLSeOyZapZG2FgFaX3Rqjujmiop0iztz_RO_B8uxJxvvC8aaf2A/viewform",
-    "registerUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeOyZapZG2FgFaX3Rqjujmiop0iztz_RO_B8uxJxvvC8aaf2A/viewform"
-  },
-  {
-    "id": "ctf-capture-the-flag",
-    "title": "CTF - Capture The Flag",
-    "name": "CTF - Capture The Flag",
-    "organizer": "Indian Institute of Technology (IIT), Madras",
-    "location": "Online",
-    "eligibility": "I, II, III, IV",
-    "prize": "Amount:  ₹ 70,000",
-    "teamSize": "1 - 2",
-    "deadline": "Open",
-    "link": "https://unstop.com/hackathons/ctf-capture-the-flag-iit-madras-1782683",
-    "registerUrl": "https://unstop.com/hackathons/ctf-capture-the-flag-iit-madras-1782683"
   }
 ]
